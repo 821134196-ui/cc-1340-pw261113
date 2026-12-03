@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-label="撤销时的额度分类与处置（每种子均值）" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+<rect width="1120" height="680" fill="#fcfcfb"/>
+<text x="40.0" y="38.0" text-anchor="start" style="font-size:21px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">撤销处置分类：未用额度立即退回，已领分片的进程安全排空</text>
+<text x="40.0" y="62.0" text-anchor="start" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">柱长为 30 个种子的平均数量；蓝=整次撤销，橙=退回未用承诺</text>
+<rect x="40.0" y="80.0" width="15.0" height="15.0" rx="3" fill="#2a78d6"></rect>
+<text x="72.0" y="93.0" text-anchor="start" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">A 整次撤销</text>
+<rect x="177.2" y="80.0" width="15.0" height="15.0" rx="3" fill="#eb6834"></rect>
+<text x="209.2" y="93.0" text-anchor="start" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">B 退回未用承诺</text>
+<text x="372.0" y="148.0" text-anchor="end" style="font-size:13.5px;fill:#0b0b0b;font-weight:600;letter-spacing:0.0px;">硬杀执行进程</text>
+<text x="372.0" y="168.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">单位：个 / 种子均值</text>
+<line x1="392.0" y1="184.0" x2="1080.0" y2="184.0" stroke="#e1e0d9" stroke-width="1"></line>
+<rect x="392.0" y="130.0" width="550.4" height="22.0" rx="4" fill="#2a78d6"><title>A 硬杀执行进程: 7.20 个（30 种子均值）</title></rect>
+<text x="950.4" y="145.0" text-anchor="start" style="font-size:13px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">7.20</text>
+<text x="400.0" y="172.0" text-anchor="start" style="font-size:11.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">B = 0（无此类处置）</text>
+<text x="372.0" y="244.0" text-anchor="end" style="font-size:13.5px;fill:#0b0b0b;font-weight:600;letter-spacing:0.0px;">安全排空执行进程（完成当前分片后退出）</text>
+<text x="372.0" y="264.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">单位：个 / 种子均值</text>
+<line x1="392.0" y1="280.0" x2="1080.0" y2="280.0" stroke="#e1e0d9" stroke-width="1"></line>
+<rect x="392.0" y="252.0" width="496.9" height="22.0" rx="4" fill="#eb6834"><title>B 安全排空执行进程（完成当前分片后退出）: 6.50 个（30 种子均值）</title></rect>
+<text x="896.9" y="267.0" text-anchor="start" style="font-size:13px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">6.50</text>
+<text x="400.0" y="242.0" text-anchor="start" style="font-size:11.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">A = 0（无此类处置）</text>
+<text x="372.0" y="340.0" text-anchor="end" style="font-size:13.5px;fill:#0b0b0b;font-weight:600;letter-spacing:0.0px;">立即退回的空闲额度（STARTING/IDLE 槽位）</text>
+<text x="372.0" y="360.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">单位：槽 / 种子均值</text>
+<line x1="392.0" y1="376.0" x2="1080.0" y2="376.0" stroke="#e1e0d9" stroke-width="1"></line>
+<rect x="392.0" y="348.0" width="53.5" height="22.0" rx="4" fill="#eb6834"><title>B 立即退回的空闲额度（STARTING/IDLE 槽位）: 0.70 槽（30 种子均值）</title></rect>
+<text x="453.5" y="363.0" text-anchor="start" style="font-size:13px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">0.70</text>
+<text x="400.0" y="338.0" text-anchor="start" style="font-size:11.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">A = 0（无此类处置）</text>
+<text x="372.0" y="436.0" text-anchor="end" style="font-size:13.5px;fill:#0b0b0b;font-weight:600;letter-spacing:0.0px;">撤销时取消的在途调度请求槽位</text>
+<text x="372.0" y="456.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">单位：槽 / 种子均值</text>
+<line x1="392.0" y1="472.0" x2="1080.0" y2="472.0" stroke="#e1e0d9" stroke-width="1"></line>
+<rect x="392.0" y="418.0" width="443.4" height="22.0" rx="4" fill="#2a78d6"><title>A 撤销时取消的在途调度请求槽位: 5.80 槽（30 种子均值）</title></rect>
+<text x="843.4" y="433.0" text-anchor="start" style="font-size:13px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">5.80</text>
+<rect x="392.0" y="444.0" width="443.4" height="22.0" rx="4" fill="#eb6834"><title>B 撤销时取消的在途调度请求槽位: 5.80 槽（30 种子均值）</title></rect>
+<text x="843.4" y="459.0" text-anchor="start" style="font-size:13px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">5.80</text>
+<text x="372.0" y="532.0" text-anchor="end" style="font-size:13.5px;fill:#0b0b0b;font-weight:600;letter-spacing:0.0px;">被围栏回收、需要重新处理的分片</text>
+<text x="372.0" y="552.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">单位：片 / 种子均值</text>
+<line x1="392.0" y1="568.0" x2="1080.0" y2="568.0" stroke="#e1e0d9" stroke-width="1"></line>
+<rect x="392.0" y="514.0" width="496.9" height="22.0" rx="4" fill="#2a78d6"><title>A 被围栏回收、需要重新处理的分片: 6.50 片（30 种子均值）</title></rect>
+<text x="896.9" y="529.0" text-anchor="start" style="font-size:13px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">6.50</text>
+<text x="400.0" y="556.0" text-anchor="start" style="font-size:11.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">B = 0（无此类处置）</text>
+<line x1="392.0" y1="114.0" x2="392.0" y2="590.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="392.0" y="616.0" text-anchor="middle" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">0.0</text>
+<line x1="564.0" y1="114.0" x2="564.0" y2="590.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="564.0" y="616.0" text-anchor="middle" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">2.2</text>
+<line x1="736.0" y1="114.0" x2="736.0" y2="590.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="736.0" y="616.0" text-anchor="middle" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">4.5</text>
+<line x1="908.0" y1="114.0" x2="908.0" y2="590.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="908.0" y="616.0" text-anchor="middle" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">6.8</text>
+<line x1="1080.0" y1="114.0" x2="1080.0" y2="590.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="1080.0" y="616.0" text-anchor="middle" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">9.0</text>
+<text x="40.0" y="658.0" text-anchor="start" style="font-size:11.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">注：A 策略对全部存活进程执行硬撤销（含已领分片者，其在途工作作废并触发重处理）；B 策略只即时收回无主额度，已领分片的进程进入 DRAINING 提交后退出。</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="860" viewBox="0 0 1120 860" role="img" aria-label="两种撤销策略在四项指标上的跨种子对比" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+<rect width="1120" height="860" fill="#fcfcfb"/>
+<text x="40.0" y="38.0" text-anchor="start" style="font-size:21px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">并发扩缩 + 数据重排场景：整次撤销 vs 退回未用承诺</text>
+<text x="40.0" y="62.0" text-anchor="start" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">每根柱为 30 个随机种子的均值；须线为各种子指标的 p95（越短越稳定）</text>
+<rect x="40.0" y="80.0" width="15.0" height="15.0" rx="3" fill="#2a78d6"></rect>
+<text x="72.0" y="93.0" text-anchor="start" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">A 整次撤销 whole-kill</text>
+<rect x="322.4" y="80.0" width="15.0" height="15.0" rx="3" fill="#eb6834"></rect>
+<text x="354.4" y="93.0" text-anchor="start" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">B 退回未用承诺 + 安全排空</text>
+<rect x="40.0" y="118.0" width="500.0" height="330.0" rx="10" fill="#fcfcfb" stroke="#c3c2b7" stroke-width="1.0"></rect>
+<text x="58.0" y="148.0" text-anchor="start" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">作业完成时间 makespan (s)</text>
+<text x="522.0" y="148.0" text-anchor="end" style="font-size:13px;fill:#006300;font-weight:700;letter-spacing:0.0px;">B 低 5%</text>
+<line x1="98.0" y1="398.0" x2="518.0" y2="398.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="88.0" y="402.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">0.0</text>
+<line x1="98.0" y1="342.5" x2="518.0" y2="342.5" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="88.0" y="346.5" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">24.5</text>
+<line x1="98.0" y1="287.0" x2="518.0" y2="287.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="88.0" y="291.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">48.9</text>
+<line x1="98.0" y1="231.5" x2="518.0" y2="231.5" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="88.0" y="235.5" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">73.4</text>
+<line x1="98.0" y1="176.0" x2="518.0" y2="176.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="88.0" y="180.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">97.8</text>
+<line x1="98.0" y1="398.0" x2="518.0" y2="398.0" stroke="#c3c2b7" stroke-width="1.4"></line>
+<path d="M178.0,398.0 L178.0,242.3 Q178.0,238.3 182.0,238.3 L266.0,238.3 Q270.0,238.3 270.0,242.3 L270.0,398.0 Z" fill="#2a78d6"><title>A 整次撤销: 均值 70.4 s，p95 80.2</title></path>
+<line x1="224.0" y1="238.3" x2="224.0" y2="216.0" stroke="#52514e" stroke-width="1.4"></line>
+<line x1="217.0" y1="216.0" x2="231.0" y2="216.0" stroke="#52514e" stroke-width="1.4"></line>
+<text x="224.0" y="229.3" text-anchor="middle" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;" stroke="#fcfcfb" stroke-width="3.5" paint-order="stroke">70.4</text>
+<text x="224.0" y="422.0" text-anchor="middle" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">A 整次撤销</text>
+<path d="M346.0,398.0 L346.0,251.0 Q346.0,247.0 350.0,247.0 L434.0,247.0 Q438.0,247.0 438.0,251.0 L438.0,398.0 Z" fill="#eb6834"><title>B 退回未用: 均值 66.5 s，p95 73.2</title></path>
+<line x1="392.0" y1="247.0" x2="392.0" y2="231.9" stroke="#52514e" stroke-width="1.4"></line>
+<line x1="385.0" y1="231.9" x2="399.0" y2="231.9" stroke="#52514e" stroke-width="1.4"></line>
+<text x="392.0" y="238.0" text-anchor="middle" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;" stroke="#fcfcfb" stroke-width="3.5" paint-order="stroke">66.5</text>
+<text x="392.0" y="422.0" text-anchor="middle" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">B 退回未用</text>
+<text x="518.0" y="442.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">s</text>
+<rect x="580.0" y="118.0" width="500.0" height="330.0" rx="10" fill="#fcfcfb" stroke="#c3c2b7" stroke-width="1.0"></rect>
+<text x="598.0" y="148.0" text-anchor="start" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">分片排队等待总时长 (s，所有等待片段求和)</text>
+<text x="1062.0" y="148.0" text-anchor="end" style="font-size:13px;fill:#006300;font-weight:700;letter-spacing:0.0px;">B 低 7%</text>
+<line x1="638.0" y1="398.0" x2="1058.0" y2="398.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="628.0" y="402.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">0</text>
+<line x1="638.0" y1="342.5" x2="1058.0" y2="342.5" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="628.0" y="346.5" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">1210</text>
+<line x1="638.0" y1="287.0" x2="1058.0" y2="287.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="628.0" y="291.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">2420</text>
+<line x1="638.0" y1="231.5" x2="1058.0" y2="231.5" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="628.0" y="235.5" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">3629</text>
+<line x1="638.0" y1="176.0" x2="1058.0" y2="176.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="628.0" y="180.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">4839</text>
+<line x1="638.0" y1="398.0" x2="1058.0" y2="398.0" stroke="#c3c2b7" stroke-width="1.4"></line>
+<path d="M718.0,398.0 L718.0,257.6 Q718.0,253.6 722.0,253.6 L806.0,253.6 Q810.0,253.6 810.0,257.6 L810.0,398.0 Z" fill="#2a78d6"><title>A 整次撤销: 均值 3147 s，p95 3967</title></path>
+<line x1="764.0" y1="253.6" x2="764.0" y2="216.0" stroke="#52514e" stroke-width="1.4"></line>
+<line x1="757.0" y1="216.0" x2="771.0" y2="216.0" stroke="#52514e" stroke-width="1.4"></line>
+<text x="764.0" y="244.6" text-anchor="middle" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;" stroke="#fcfcfb" stroke-width="3.5" paint-order="stroke">3147</text>
+<text x="764.0" y="422.0" text-anchor="middle" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">A 整次撤销</text>
+<path d="M886.0,398.0 L886.0,267.0 Q886.0,263.0 890.0,263.0 L974.0,263.0 Q978.0,263.0 978.0,267.0 L978.0,398.0 Z" fill="#eb6834"><title>B 退回未用: 均值 2942 s，p95 3422</title></path>
+<line x1="932.0" y1="263.0" x2="932.0" y2="241.0" stroke="#52514e" stroke-width="1.4"></line>
+<line x1="925.0" y1="241.0" x2="939.0" y2="241.0" stroke="#52514e" stroke-width="1.4"></line>
+<text x="932.0" y="254.0" text-anchor="middle" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;" stroke="#fcfcfb" stroke-width="3.5" paint-order="stroke">2942</text>
+<text x="932.0" y="422.0" text-anchor="middle" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">B 退回未用</text>
+<text x="1058.0" y="442.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">s</text>
+<rect x="40.0" y="486.0" width="500.0" height="330.0" rx="10" fill="#fcfcfb" stroke="#c3c2b7" stroke-width="1.0"></rect>
+<text x="58.0" y="516.0" text-anchor="start" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">分片重复处理尝试 (次/ run)</text>
+<text x="522.0" y="516.0" text-anchor="end" style="font-size:13px;fill:#006300;font-weight:700;letter-spacing:0.0px;">B 低 51%</text>
+<line x1="98.0" y1="766.0" x2="518.0" y2="766.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="88.0" y="770.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">0.0</text>
+<line x1="98.0" y1="710.5" x2="518.0" y2="710.5" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="88.0" y="714.5" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">6.6</text>
+<line x1="98.0" y1="655.0" x2="518.0" y2="655.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="88.0" y="659.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">13.1</text>
+<line x1="98.0" y1="599.5" x2="518.0" y2="599.5" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="88.0" y="603.5" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">19.7</text>
+<line x1="98.0" y1="544.0" x2="518.0" y2="544.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="88.0" y="548.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">26.3</text>
+<line x1="98.0" y1="766.0" x2="518.0" y2="766.0" stroke="#c3c2b7" stroke-width="1.4"></line>
+<path d="M178.0,766.0 L178.0,651.5 Q178.0,647.5 182.0,647.5 L266.0,647.5 Q270.0,647.5 270.0,651.5 L270.0,766.0 Z" fill="#2a78d6"><title>A 整次撤销: 均值 14.0 次，p95 21.6</title></path>
+<line x1="224.0" y1="647.5" x2="224.0" y2="584.0" stroke="#52514e" stroke-width="1.4"></line>
+<line x1="217.0" y1="584.0" x2="231.0" y2="584.0" stroke="#52514e" stroke-width="1.4"></line>
+<text x="224.0" y="638.5" text-anchor="middle" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;" stroke="#fcfcfb" stroke-width="3.5" paint-order="stroke">14.0</text>
+<text x="224.0" y="790.0" text-anchor="middle" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">A 整次撤销</text>
+<path d="M346.0,766.0 L346.0,712.0 Q346.0,708.0 350.0,708.0 L434.0,708.0 Q438.0,708.0 438.0,712.0 L438.0,766.0 Z" fill="#eb6834"><title>B 退回未用: 均值 6.9 次，p95 12.0</title></path>
+<line x1="392.0" y1="708.0" x2="392.0" y2="664.7" stroke="#52514e" stroke-width="1.4"></line>
+<line x1="385.0" y1="664.7" x2="399.0" y2="664.7" stroke="#52514e" stroke-width="1.4"></line>
+<text x="392.0" y="699.0" text-anchor="middle" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;" stroke="#fcfcfb" stroke-width="3.5" paint-order="stroke">6.9</text>
+<text x="392.0" y="790.0" text-anchor="middle" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">B 退回未用</text>
+<text x="518.0" y="810.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">次</text>
+<rect x="580.0" y="486.0" width="500.0" height="330.0" rx="10" fill="#fcfcfb" stroke="#c3c2b7" stroke-width="1.0"></rect>
+<text x="598.0" y="516.0" text-anchor="start" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;">撤销造成的恢复等待 (s，仅被回收分片)</text>
+<text x="1062.0" y="516.0" text-anchor="end" style="font-size:13px;fill:#006300;font-weight:700;letter-spacing:0.0px;">B 低 100%</text>
+<line x1="638.0" y1="766.0" x2="1058.0" y2="766.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="628.0" y="770.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">0.0</text>
+<line x1="638.0" y1="710.5" x2="1058.0" y2="710.5" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="628.0" y="714.5" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">66.3</text>
+<line x1="638.0" y1="655.0" x2="1058.0" y2="655.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="628.0" y="659.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">132.6</text>
+<line x1="638.0" y1="599.5" x2="1058.0" y2="599.5" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="628.0" y="603.5" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">198.9</text>
+<line x1="638.0" y1="544.0" x2="1058.0" y2="544.0" stroke="#e1e0d9" stroke-width="1"></line>
+<text x="628.0" y="548.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">265.2</text>
+<line x1="638.0" y1="766.0" x2="1058.0" y2="766.0" stroke="#c3c2b7" stroke-width="1.4"></line>
+<path d="M718.0,766.0 L718.0,655.0 Q718.0,651.0 722.0,651.0 L806.0,651.0 Q810.0,651.0 810.0,655.0 L810.0,766.0 Z" fill="#2a78d6"><title>A 整次撤销: 均值 137.4 s，p95 217.4</title></path>
+<line x1="764.0" y1="651.0" x2="764.0" y2="584.0" stroke="#52514e" stroke-width="1.4"></line>
+<line x1="757.0" y1="584.0" x2="771.0" y2="584.0" stroke="#52514e" stroke-width="1.4"></line>
+<text x="764.0" y="642.0" text-anchor="middle" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;" stroke="#fcfcfb" stroke-width="3.5" paint-order="stroke">137.4</text>
+<text x="764.0" y="790.0" text-anchor="middle" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">A 整次撤销</text>
+<path d="M886.0,766.0 L886.0,766.0 Q886.0,766.0 886.0,766.0 L978.0,766.0 Q978.0,766.0 978.0,766.0 L978.0,766.0 Z" fill="#eb6834"><title>B 退回未用: 均值 0.0 s，p95 0.0</title></path>
+<text x="932.0" y="757.0" text-anchor="middle" style="font-size:15px;fill:#0b0b0b;font-weight:700;letter-spacing:0.0px;" stroke="#fcfcfb" stroke-width="3.5" paint-order="stroke">0.0</text>
+<text x="932.0" y="790.0" text-anchor="middle" style="font-size:12.5px;fill:#52514e;font-weight:400;letter-spacing:0.0px;">B 退回未用</text>
+<text x="1058.0" y="810.0" text-anchor="end" style="font-size:10.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">s</text>
+<text x="40.0" y="842.0" text-anchor="start" style="font-size:11.5px;fill:#898781;font-weight:400;letter-spacing:0.0px;">数据来源：results/aggregate.json（python3 run_experiment.py 可复现，固定随机种子流）</text>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "race": "late_completion_after_whole_revoke_restart",
+  "arms": {
+    "validated": {
+      "new_attempt_accepted": true,
+      "new_attempt_reason": "accepted",
+      "late_receipt_accepted": false,
+      "late_receipt_reason": "stale_generation_completion",
+      "output_records": 1,
+      "duplicate_outputs": 0,
+      "rejection_kinds": [
+        "stale_generation_completion"
+      ]
+    },
+    "unvalidated": {
+      "new_attempt_accepted": true,
+      "new_attempt_reason": "accepted_unsafe",
+      "late_receipt_accepted": true,
+      "late_receipt_reason": "accepted_unsafe",
+      "output_records": 2,
+      "duplicate_outputs": 1,
+      "rejection_kinds": []
+    }
+  },
+  "ownership_check_prevents_duplicate": true
+}
